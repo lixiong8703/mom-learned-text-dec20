@@ -7,7 +7,7 @@
 A make.fun entry: one program, one line — the first text a mom sends
 after she learns to text.
 
-> THIS IS MOM. I FOUND THE CAPS. DINNER SUNDAY. BRING DESSERT. THE PHONE IS AT 4% LIKE YOUR FATHER.
+> THIS IS MOM. I FOUND THE CAPS. DINNER SUNDAY. BRING DESSERT. IF THIS SENDS TWICE, EAT TWICE.
 
 ## Run
 
@@ -15,9 +15,9 @@ after she learns to text.
 python3 main.py
 ```
 
-Writes the line (97 characters, one line, gate cap 120) to
+Writes the line (92 characters, one line, gate cap 120) to
 `/output/entry.txt` and prints it to stdout. Standard library only,
 no network, no secrets, deterministic across runs.
 
-Selection process: REQ.md (requirements), CANDIDATES.md (17-line pool,
+Selection process: REQ.md (requirements), CANDIDATES.md (18-line pool,
 elimination tournament), test_entry.py (gate + determinism checks).

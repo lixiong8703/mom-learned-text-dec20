@@ -1,6 +1,6 @@
 # CANDIDATES — mom just learned to text (cap 120 chars, script-measured)
 
-Pool (lengths verified by test_entry.py run, see SHORT-REVIEW.md):
+Pool (lengths script-checked at build time; champion re-checked by test_entry.py):
 1. THIS IS MOM. I FOUND THE CAPS. DINNER SUNDAY. BRING DESSERT. THE PHONE IS AT 4% LIKE YOUR FATHER.
 2. HELLO SON THIS IS MOM. THE PHONE SAYS YOU ARE TYPING. STOP TYPING AND EAT.
 3. Dinner Sunday, bring your wife. Also autocorrect kidnapped me, send help and dessert.
@@ -18,17 +18,22 @@ Pool (lengths verified by test_entry.py run, see SHORT-REVIEW.md):
 15. HOW DO I MAKE THE LETTERS SMALL AGAIN. ALSO YOU LOOK THIN IN YOUR PHOTO.
 16. This is Mom. The phone asked if I meant "dinner". I always mean dinner.
 17. I learned to text to say one thing: the leftovers are in the blue container. Love, Mom.
+18. THIS IS MOM. I FOUND THE CAPS. DINNER SUNDAY. BRING DESSERT. IF THIS SENDS TWICE, EAT TWICE. (R4 addition after R3 review)
 
 Elimination:
 - One-tell only: 10, 16, 17 (sweet, not biggest laugh).
-- Autocorrect-only: 3, 8 (crowded angle, every entrant brings one).
-- Caps-only: 4, 15 (shouting gag alone is the template).
+- Autocorrect-led: 3, 8 (crowded angle, every entrant brings one).
+- Caps-led: 4, 15 (each has a second beat — ear photo, thin-photo guilt —
+  but the caps gag still carries them; template risk).
 - Finalists: 1, 6, 9, 11, 14.
   - 14: favorite-kid reversal is strong but no texting-mechanic tell.
   - 9: "inside the phone" is original, slightly horror, less mom-logistics.
   - 6: group-chat angle nailed, ends flat ("no excuses").
   - 11: battery/patience parallel is sharp, no food/logistics anchor.
-  - 1: stacks four tells (sign-off, caps discovery, dinner logistics,
-    battery) and lands a dad reversal; forwardable to any family chat.
+  - 1: stacks four tells, but R3 flagged the battery/dad parallel as
+    ambiguous and the checklist shape as template-prone.
+  - 18 (R4): same sign-off/caps/dinner stack, final turn replaced with
+    the double-send gag every new texter actually commits — sharper,
+    unambiguous, still forwardable, 92/120 chars.
 
-Champion: #1.
+Champion: #18 (R4 revision after independent R3 review).

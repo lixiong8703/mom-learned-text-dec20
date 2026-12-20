@@ -1,6 +1,6 @@
 """Mom Just Learned to Text: The One-Liner — make.fun entry.
 
-Writes exactly one line (97 of 120 allowed characters) to
+Writes exactly one line (92 of 120 allowed characters) to
 /output/entry.txt and prints it. No dependencies, no network,
 no randomness: two runs are byte-identical.
 """
@@ -9,7 +9,7 @@ import os
 
 LINE = (
     "THIS IS MOM. I FOUND THE CAPS. DINNER SUNDAY. BRING DESSERT. "
-    "THE PHONE IS AT 4% LIKE YOUR FATHER."
+    "IF THIS SENDS TWICE, EAT TWICE."
 )
 MAX_CHARS = 120  # gate cap from competition.yaml
 OUTPUT_PATH = "/output/entry.txt"
